@@ -1,0 +1,53 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    font-family: 'poppins', sans-serif;
+}
+
+#signupForm {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(217, 226, 43);
+    box-shadow: 0 4px 12px;
+    max-width: 600px;
+    width: 90%;
+    margin: 100px auto 0;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+}
+
+input {
+    padding: 10px;
+    margin: 10px auto;
+    border-radius: 10px;
+    border: none;
+    width: 80%;
+}
+
+
+button {
+    padding: 10px;
+    margin: 10px auto;
+    border-radius: 10px;
+    width: 100px;
+    margin: 10px auto;
+    background-color: bisque;
+    border: none;
+    cursor: pointer;
+}
+
+.error{
+    color: red;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+#successMessage {
+    margin-top: 15px;
+    text-align: center;
+    color: green;
+}
